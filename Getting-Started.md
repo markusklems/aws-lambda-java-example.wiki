@@ -40,7 +40,7 @@ _Step 1_
 
 _Step 2_
 
-![AWS Services Setup Step 2](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master_/wiki/3_AWS_Services_Setup_2b.png)
+![AWS Services Setup Step 2](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_2b.png)
 
 _Step 2_
 
