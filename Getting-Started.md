@@ -8,6 +8,7 @@ More detailed info on how to get started.
 4. Sign up for AWS Lambda, API Gateway, DynamoDB, and SES (if you have not done so, yet).
 
 ![IDE Setup Step 3](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/1_IDE_Setup_3.png)
+
 _Step 1_
 
 ### Upload Lambda Functions
@@ -16,6 +17,7 @@ _Step 1_
 3. Give the Lambda Functions an IAM role that allows access to DynamoDB and SES.
 
 ![Upload Lambda Functions Step 1](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/2_Upload_Lambda_Functions_1.png)
+
 _Step 1_
 
 ### AWS Services setup
@@ -33,14 +35,23 @@ Deploy the API.
 ![AWS Services Setup Step 1](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_1.png)
 _Step 1_
 ![AWS Services Setup Step 2](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_2.png)
+
 _Step 2_
-![AWS Services Setup Step 2](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master_/wiki/3_AWS_Services_Setup_2b.png)_
+
+![AWS Services Setup Step 2](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master_/wiki/3_AWS_Services_Setup_2b.png)
+
 _Step 2_
+
 ![AWS Services Setup Step 4](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_4.png)
+
 _Step 4_
+
 ![AWS Services Setup Step 4](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_4b.png)
+
 _Step 4_
+
 ![AWS Services Setup Step 4](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_4c.png)
+
 _Step 4_
 
 ### Run Lambda Functions
