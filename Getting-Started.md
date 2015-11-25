@@ -33,7 +33,9 @@ _Step 1_
 Deploy the API.
 
 ![AWS Services Setup Step 1](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_1.png)
+
 _Step 1_
+
 ![AWS Services Setup Step 2](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_2.png)
 
 _Step 2_
