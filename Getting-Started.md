@@ -8,6 +8,7 @@ More detailed info on how to get started.
 4. Sign up for AWS Lambda, API Gateway, DynamoDB, and SES (if you have not done so, yet).
 
 ![IDE Setup Step 3](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/1_IDE_Setup_3.png)
+_Step 1_
 
 ### Upload Lambda Functions
 1. Right click on the LambdaForm project folder > Amazon Web Services > Upload Function to AWS Lambda > Follow the steps in the wizard and create a new Lambda Function.
@@ -15,6 +16,7 @@ More detailed info on how to get started.
 3. Give the Lambda Functions an IAM role that allows access to DynamoDB and SES.
 
 ![Upload Lambda Functions Step 1](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/2_Upload_Lambda_Functions_1.png)
+_Step 1_
 
 ### AWS Services setup
 1. Set up a DynamoDB table named 'lambda-reimbursment' with the Hash Key 'employee_id' of type String. In the example, the EU-WEST-1 region (Ireland) is chosen.
@@ -29,11 +31,17 @@ More detailed info on how to get started.
 Deploy the API.
 
 ![AWS Services Setup Step 1](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_1.png)
+_Step 1_
 ![AWS Services Setup Step 2](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_2.png)
-![AWS Services Setup Step 2](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_2b.png)
+_Step 2_
+![AWS Services Setup Step 2](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master_/wiki/3_AWS_Services_Setup_2b.png)_
+_Step 2_
 ![AWS Services Setup Step 4](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_4.png)
+_Step 4_
 ![AWS Services Setup Step 4](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_4b.png)
+_Step 4_
 ![AWS Services Setup Step 4](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/3_AWS_Services_Setup_4c.png)
+_Step 4_
 
 ### Run Lambda Functions
 1. Right click on the LambdaForm project folder > Amazon Web Services > Run Function on AWS Lambda > Enter a JSON object like this one:
