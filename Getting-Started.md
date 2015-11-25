@@ -16,10 +16,6 @@ _Step 1_
 2. Upload the Lambda Functions of the other two projects LambdaSendMail and LambdaApproval.
 3. Give the Lambda Functions an IAM role that allows access to DynamoDB and SES.
 
-![Upload Lambda Functions Step 1](https://raw.githubusercontent.com/markusklems/aws-lambda-java-example/master/wiki/2_Upload_Lambda_Functions_1.png)
-
-_Step 1_
-
 ### AWS Services setup
 1. Set up a DynamoDB table named 'lambda-reimbursment' with the Hash Key 'employee_id' of type String. In the example, the EU-WEST-1 region (Ireland) is chosen.
 2. In the AWS dashboard, go to Lambda > LambdaSendMail > Event source. Add an event source of type DynamoDB (table: lambda-reimbursment) with default settings.
